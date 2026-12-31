@@ -1,0 +1,9 @@
+[tools]
+go = "latest"
+hyperfine = "latest"
+node = "latest"
+zig = "0.17.1"
+zls = "0.17.1"
+
+[settings]
+idiomatic_version_file_enable_tools = ["zig"]

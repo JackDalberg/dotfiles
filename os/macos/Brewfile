@@ -1,0 +1,12 @@
+  brew "git"
+  brew "neovim"
+  brew "mise"
+  brew "ripgrep"
+
+  brew "cmake"
+  brew "ninja"
+  brew "make"
+  brew "pkg-config"
+
+  cask "ghostty"
+  cask "discord"
